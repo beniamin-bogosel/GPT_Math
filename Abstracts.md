@@ -4,21 +4,7 @@ Author: [Beniamin Bogosel](https://beniamin-bogosel.github.io/), Faculty of Exac
 
 Prepared with assistance from OpenAI GPT models. The author retains responsibility for the content.
 
-## 1. A sharp polygonal Finsler–Hadwiger inequality
-
-[Paper (PDF)](Results/QuantitativeIsoperimetric/sharp_polygonal_finsler_hadwiger.pdf)
-
-For every convex $n$-gon of positive area $A$ with side lengths $a_1,\ldots,a_n$, we prove
-
-$$
-\sum_{i=1}^n a_i^2 \ge 4\tan\frac{\pi}{n}\,A
-+c_n\sum_{i<j}(a_i-a_j)^2,
-\qquad c_n=1-\frac{\tan(\pi/n)}{\tan(\pi/(n-1))},
-$$
-
-where $c_3=1$. The coefficient is optimal, and equality holds exactly for regular polygons. Sharpness is approached by cyclic polygons with one side tending to zero and the other sides tending to those of a regular $(n-1)$-gon, or a doubled segment when $n=3$. The proof combines the classical maximal-area property of cyclic polygons with a two-variable minimization on the simplex of half central angles. Equivalently, we determine the best constant controlling the side-length variance by the polygonal isoperimetric deficit. Combined with a classical radial-variance inequality and the established convexification reduction, the estimate recovers the main stability estimates of Indrei and Nurbekyan with explicit constants. The cases $n=3$ and $n=4$ recover known Finsler–Hadwiger inequalities.
-
-## 2. Meissner Conjecture Work
+## 1. Meissner Conjecture Work
 
 [Paper (PDF)](Results/MeissnerConjecture/MeissnerConjectureWork.pdf)
 
@@ -31,7 +17,7 @@ $$
 
 so every width-one volume minimizer has circumradius greater than $0.60247$. This is not a better universal volume bound than Jiang's stated $0.41275$. We consolidate further analytic and computer-assisted results: generating circumcontacts of finite Meissner polyhedra; improved static repair using Jiang's contact deficit; square-cell stability for a specified canonical refinement class; joint product–radius ascent criteria; and a uniform instability certificate for symmetric stars with every odd number of opposite vertices at least five. A separate analysis explains an obstruction to using Hynd's weak flow backward. All hypotheses, numerical qualifications, and unresolved steps are retained. The conjecture, maximal circumradius of a minimizer, and the unrestricted tetrahedral completion inequality remain open.
 
-## 3. Area-minimizing polygons with a regular difference body
+## 2. Area-minimizing polygons with a regular difference body
 
 [Paper (PDF)](Results/RegularDifferenceBody/discrete_area_m3n.pdf)
 
@@ -42,3 +28,23 @@ $$
 $$
 
 Equality holds precisely when the cyclic side-length sequence consists of three blocks of $n$ maximal lengths alternating with three blocks of $n$ zero lengths. The proof constructs a circumscribed regular hexagon from finitely many support values and derives an exact nonnegative area deficit using polygon mixed areas. The equality argument is a finite normal-cone calculation. No continuous constant-width area-minimization theorem is used.
+
+## 3. The spherical cube and the least-perimeter partition of the sphere into six equal areas
+
+[Paper (PDF)](Results/SphericalCube/Spherical_cube_paper.pdf)
+
+We give a computer-assisted proof of the conjecture that every partition of the unit sphere into six equal areas has total interface length at least $12\arccos(1/3)$, with equality only for the spherical cube. The six sets may be disconnected. We prove a local inequality for closed walks by assigning to each arc a signed area correction bounded in proportion to its length. This correction cancels across interfaces. Near a regular square, a polar-coordinate estimate relates the square of the area correction to the length lost on replacing the arc by its chord. The remaining scalar inequalities are verified by integer interval arithmetic.
+
+## Archived abstract
+
+### A sharp polygonal Finsler–Hadwiger inequality
+
+For every convex $n$-gon of positive area $A$ with side lengths $a_1,\ldots,a_n$, we prove
+
+$$
+\sum_{i=1}^n a_i^2 \ge 4\tan\frac{\pi}{n}\,A
++c_n\sum_{i<j}(a_i-a_j)^2,
+\qquad c_n=1-\frac{\tan(\pi/n)}{\tan(\pi/(n-1))},
+$$
+
+where $c_3=1$. The coefficient is optimal, and equality holds exactly for regular polygons. Sharpness is approached by cyclic polygons with one side tending to zero and the other sides tending to those of a regular $(n-1)$-gon, or a doubled segment when $n=3$. The proof combines the classical maximal-area property of cyclic polygons with a two-variable minimization on the simplex of half central angles. Equivalently, we determine the best constant controlling the side-length variance by the polygonal isoperimetric deficit. Combined with a classical radial-variance inequality and the established convexification reduction, the estimate recovers the main stability estimates of Indrei and Nurbekyan with explicit constants. The cases $n=3$ and $n=4$ recover known Finsler–Hadwiger inequalities.
