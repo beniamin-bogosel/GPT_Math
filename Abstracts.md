@@ -35,6 +35,12 @@ Equality holds precisely when the cyclic side-length sequence consists of three 
 
 We give a computer-assisted proof of the conjecture that every partition of the unit sphere into six equal areas has total interface length at least $12\arccos(1/3)$, with equality only for the spherical cube. The six sets may be disconnected. We prove a local inequality for closed walks by assigning to each arc a signed area correction bounded in proportion to its length. This correction cancels across interfaces. Near a regular square, a polar-coordinate estimate relates the square of the area correction to the length lost on replacing the arc by its chord. The remaining scalar inequalities are verified by integer interval arithmetic.
 
+## 4. Strongly critical generators of area-minimizing Meissner polyhedra
+
+[Paper (PDF)](Results/StrongCriticality/Strong_criticality.pdf)
+
+For a finite extremal diameter set $X$ in three dimensions, let $a(X)$ be the minimum surface area among Meissner polyhedra based on $X$. Liu's fixed-site theorem gives $a(Y)\le a(X)$ for extremal $Y\subseteq X$. We characterize equality. All sites of $X\setminus Y$ must be marks on arcs retained in a single optimal completion of $Y$, and this condition suffices. It follows that an area-minimizing Meissner polyhedron has a unique strongly critical generator. In any generating set of such a body the sites with at least three diametric neighbors recover that generator. We explain Liu's local comparison and give two alternative proofs, one by comparing section volumes with a verified interval estimate, the other by a diameter test and hand estimates for centered slopes.
+
 ## Archived abstract
 
 ### A sharp polygonal Finsler–Hadwiger inequality

@@ -9,7 +9,13 @@ Read the numbered abstracts in [Abstracts.md](Abstracts.md).
 | 1 | Meissner Conjecture Work | [PDF](Results/MeissnerConjecture/MeissnerConjectureWork.pdf) | References and verification details in the PDF |
 | 2 | Area-minimizing polygons with a regular difference body | [PDF](Results/RegularDifferenceBody/discrete_area_m3n.pdf) | References and complete proof in the PDF |
 | 3 | The spherical cube and the least-perimeter partition of the sphere into six equal areas | [PDF](Results/SphericalCube/Spherical_cube_paper.pdf) | [Python checker](Results/SphericalCube/check_cube.py) for Section 7 and Appendix A |
+| 4 | Strongly critical generators of area-minimizing Meissner polyhedra | [PDF](Results/StrongCriticality/Strong_criticality.pdf) | [Interval checker and verification log](Results/StrongCriticality) |
 
-Run both sets of scalar inequality checks for the spherical cube paper with `make check`. They use only the Python 3.8+ standard library. With the local LaTeX source available, `make pdf` rebuilds the paper using pdfLaTeX.
+Run `make check` to verify the scalar inequalities in both papers with Python 3.9 or later. The checks use only the standard library.
+
+- **Spherical cube** — `make check-cube` runs both parameter sets from Section 7.
+- **Strong criticality** — `make check-strong` runs the [interval checker](Results/StrongCriticality/verify_rectangle.py) for V5 and V11. Section V12 explains the calculation and the [verification log](Results/StrongCriticality/verification.txt) records the expected output.
+
+With the local LaTeX sources and figures available, `make pdf` rebuilds these two papers using pdfLaTeX. Use `make pdf-cube` or `make pdf-strong` to build one paper.
 
 The manuscripts acknowledge assistance from OpenAI GPT models. The author retains responsibility for the content.
